@@ -1,8 +1,4 @@
-Welcome to the Symbiogd wiki !
-
-This wiki is copied from the [forked Symbiose wiki](https://github.com/gd-99/symbiose) . Until I update the documents, Symbiose and Symbiogd are equivelent
-
-This Symbiogd repository has been created from Symbiose -version 1.0 beta 4 - found at [SourceForge](https://sourceforge.net/projects/symbiose/), which appears to be a slightly earlier version of [Symbiose found on GitHub](https://github.com/symbiose/symbiose) marked as version 1.0 beta 5. The reason for this repository is because I couldn't get the beta 5 version to run on my set-up, but the beta 4 does.
+Welcome to the Symbiose wiki !
 
 > This wiki is incomplete. We need your help !
 
